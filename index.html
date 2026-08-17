@@ -798,6 +798,24 @@ function printRecord(id) {
       <h3 style="background:#edf3ff;padding:8px;margin-top:18px">3. REPRESENTANTE LEGAL 2</h3>
       <p><b>Nombre:</b> ${val(r.rep2?.nombre)}<br><b>Cédula:</b> ${val(r.rep2?.cedula)} &nbsp;&nbsp; <b>Celular:</b> ${val(r.rep2?.celular)}<br>
       <b>Parentesco:</b> ${val(r.rep2?.parentesco)}<br><b>Dirección:</b> ${val(r.rep2?.direccion)}</p>
+
+      <div style="margin-top:70px;display:grid;grid-template-columns:repeat(3,1fr);gap:36px;text-align:center;font-size:12px;page-break-inside:avoid">
+        <div>
+          <div style="border-top:1px solid #111;padding-top:7px;font-weight:700">${val(r.rep1?.nombre)}</div>
+          <div style="margin-top:4px;font-weight:700">REPRESENTANTE LEGAL 1</div>
+          <div style="margin-top:2px;color:#555">Firma</div>
+        </div>
+        <div>
+          <div style="border-top:1px solid #111;padding-top:7px;font-weight:700">${val(r.estudiante)}</div>
+          <div style="margin-top:4px;font-weight:700">ESTUDIANTE</div>
+          <div style="margin-top:2px;color:#555">Firma</div>
+        </div>
+        <div>
+          <div style="border-top:1px solid #111;padding-top:7px;font-weight:700">&nbsp;</div>
+          <div style="margin-top:4px;font-weight:700">TUTOR</div>
+          <div style="margin-top:2px;color:#555">Firma</div>
+        </div>
+      </div>
     </div>`;
   $("printArea").classList.remove("hidden");
   window.print();
